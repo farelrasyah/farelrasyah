@@ -1,7 +1,7 @@
 <!-- Cards in wrapped/cards are regenerated daily by .github/workflows/wrapped.yml. Edit wrapped/config.json to change the text. -->
 
 <div align="center">
-  <img src="wrapped/cards/hero.svg?v=845cdb52c1c591b2" width="100%" alt="Farel's GitHub Wrapped" />
+  <img src="wrapped/cards/hero-845cdb52c1c591b2.svg" width="100%" alt="Farel's GitHub Wrapped" />
 </div>
 
 <p align="center">
@@ -12,11 +12,11 @@
 </p>
 
 <div align="center">
-  <img src="wrapped/cards/stats.svg?v=baba97527f1fc3bf" width="100%" alt="GitHub stats this year: contributions, streak, best month, best day, stars, top languages and coding personality" />
+  <img src="wrapped/cards/stats-baba97527f1fc3bf.svg" width="100%" alt="GitHub stats this year: contributions, streak, best month, best day, stars, top languages and coding personality" />
   <br /><br />
-  <img src="wrapped/cards/top.svg?v=6ed40f238a897e5e" width="100%" alt="Top repos and numbers this year" />
+  <img src="wrapped/cards/top-6ed40f238a897e5e.svg" width="100%" alt="Top repos and numbers this year" />
   <br /><br />
-  <img src="wrapped/cards/career.svg?v=dafc04ebf3472c9a" width="100%" alt="Career so far: Ovara, Universal Big Data, and PaperPlay Studio" />
+  <img src="wrapped/cards/career-dafc04ebf3472c9a.svg" width="100%" alt="Career so far: Ovara, Universal Big Data, and PaperPlay Studio" />
 </div>
 
 <br />
