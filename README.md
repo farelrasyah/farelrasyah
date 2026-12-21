@@ -12,7 +12,7 @@
 </p>
 
 <div align="center">
-  <img src="wrapped/cards/stats-8dd3970cefc1d232.svg" width="100%" alt="GitHub stats this year: contributions, streak, best month, best day, stars, top languages and coding personality" />
+  <img src="wrapped/cards/stats-f936dea2fe136b14.svg" width="100%" alt="GitHub stats this year: contributions, streak, best month, best day, stars, top languages and coding personality" />
   <br /><br />
   <img src="wrapped/cards/top-6ed40f238a897e5e.svg" width="100%" alt="Top repos and numbers this year" />
   <br /><br />
@@ -24,7 +24,7 @@
 <div align="center">
   <img src="wrapped/cards/about-6aa82311d973212e.svg" width="100%" alt="About Farel Rasyah" />
   <br /><br />
-  <img src="wrapped/cards/stack-11bf5ea55080d279.svg" width="100%" alt="Farel Rasyah technology stack" />
+  <img src="wrapped/cards/stack-190407912f17af15.svg" width="100%" alt="Farel Rasyah technology stack" />
 </div>
 
 <br />
