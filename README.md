@@ -5,10 +5,10 @@
 </div>
 
 <p align="center">
-  <a href="https://www.farelrasyah.my.id/"><b>Portfolio</b></a> ·
-  <a href="https://www.linkedin.com/in/farelrasyah/"><b>LinkedIn</b></a> ·
-  <a href="https://www.instagram.com/farelrasyah/"><b>Instagram</b></a> ·
-  <a href="mailto:farelrasyah87@gmail.com"><b>Email</b></a>
+  <a href="https://www.farelrasyah.my.id/"><img src="wrapped/social/portfolio.svg" width="190" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/farelrasyah/"><img src="wrapped/social/linkedin.svg" width="190" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/farelrasyah/"><img src="wrapped/social/instagram.svg" width="190" alt="Instagram" /></a>
+  <a href="mailto:farelrasyah87@gmail.com"><img src="wrapped/social/email.svg" width="190" alt="Email" /></a>
 </p>
 
 <div align="center">
