@@ -206,7 +206,6 @@ function compute(user, { year, from, to }) {
   if (!languages.length) languages = languageShares(user.repositories.nodes.map((n) => ({ weight: 1, edges: n.languages.edges })));
 
   const topRepos = repos
-    .filter((r) => !r.repository.isPrivate) // private repo names never leave the API
     .sort((a, b) => b.contributions.totalCount - a.contributions.totalCount)
     .slice(0, 5)
     .map((r) => ({
