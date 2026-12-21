@@ -492,11 +492,49 @@ function careerCard() {
   return svg(W, H, b, `${config.displayName}'s career so far`);
 }
 
+// ---------- profile cards ----------
+function aboutCard() {
+  const H = 580, P = 48;
+  let b = `<rect width="${W}" height="${H}" rx="32" fill="${C.ink}"/>`;
+  b += anim(label(P, 68, 'The person behind the code', {fill:C.lime}), 'rise');
+  b += anim(text(P, 142, 'Hello, I’m', {f:'black',size:62}), 'rise');
+  b += anim(text(P, 212, 'Farel Rasyah.', {f:'black',size:fit('Farel Rasyah.','black',66,W-2*P),fill:C.lime}), 'rise');
+  b += anim(text(P, 255, 'FULL STACK SOFTWARE ENGINEER', {f:'mono',size:15,fill:C.paper,opacity:.7}), 'rise');
+  b += `<rect x="${P}" y="292" width="${W-2*P}" height="1" fill="${C.paper}" fill-opacity=".22"/>`;
+  const lines = ['I build reliable digital products, from backend', 'systems and APIs to web and mobile experiences.'];
+  lines.forEach((s,i)=>b+=anim(text(P,344+i*32,s,{f:'semi',size:22,opacity:.9}),'rise'));
+  const tags=[['BACKEND',C.lilac],['MOBILE',C.pink],['WEB',C.lime],['AUTOMATION',C.orange]];
+  let x=P; tags.forEach(([s,color])=>{const w=width(s,'mono',13)+34; b+=anim(`<rect width="${w}" height="38" rx="19" fill="${color}"/>`+label(w/2,24,s,{size:13,anchor:'middle',fill:C.ink}),'rise',x,410); x+=w+10;});
+  b+=anim(label(P, 530, 'Informatics · Institut Asia Malang', {fill:C.paper,size:13,opacity:.65}),'rise');
+  return svg(W,H,b,'About Farel Rasyah: full stack software engineer');
+}
+function stackCard() {
+  const H=720,P=48,gap=16,cw=(W-2*P-gap)/2;
+  let b=`<rect width="${W}" height="${H}" rx="32" fill="${C.ink}"/>`;
+  b+=anim(label(P,68,'The tools behind the work',{fill:C.lime}),'rise');
+  b+=anim(text(P,137,'Tech stack.',{f:'black',size:65,fill:C.paper}),'rise');
+  const tiles=[
+    {title:'Languages', color:C.lime, lines:['TypeScript · JavaScript','PHP · Dart · Go','Python · Kotlin']},
+    {title:'Frontend', color:C.pink, lines:['React · Next.js · Vue.js','Tailwind CSS','HTML · CSS']},
+    {title:'Backend', color:C.lilac, lines:['Laravel · NestJS','Node.js · Express.js','REST APIs']},
+    {title:'Mobile & Data', color:C.orange, lines:['Flutter · Firebase · Supabase','PostgreSQL · MySQL','MongoDB · Docker · Git']},
+  ];
+  tiles.forEach((t,i)=>{let x=P+(i%2)*(cw+gap), y=172+Math.floor(i/2)*246;
+    let c=`<rect width="${cw}" height="226" rx="24" fill="${t.color}"/>`;
+    c+=text(22,48,t.title,{f:'black',size:fit(t.title,'black',32,cw-44),fill:C.ink});
+    c+=`<line x1="22" y1="68" x2="${cw-22}" y2="68" stroke="${C.ink}" stroke-opacity=".22"/>`;
+    t.lines.forEach((line,j)=>c+=text(22,108+j*35,line,{f:'semi',size:fit(line,'semi',19,cw-44,13),fill:C.ink,opacity:.9}));
+    b+=anim(c,'rise',x,y);
+  });
+  b+=anim(label(P,686,'Building across web · mobile · backend',{fill:C.paper,size:12,opacity:.55}),'rise');
+  return svg(W,H,b,'Farel Rasyah technology stack');
+}
+
 // ---------- main ----------
 const info = yearInfo();
 const user = DEMO ? demoData(info) : await fetchGitHub(config.login, info.from, info.to);
 const data = compute(user, info);
 await mkdir(OUT, { recursive: true });
-const cards = { "hero.svg": heroCard(data), "stats.svg": statsCard(data), "top.svg": topCard(data), "career.svg": careerCard() };
+const cards = { "hero.svg": heroCard(data), "stats.svg": statsCard(data), "top.svg": topCard(data), "career.svg": careerCard(), "about.svg": aboutCard(), "stack.svg": stackCard() };
 for (const [file, content] of Object.entries(cards)) await writeFile(path.join(OUT, file), content);
 console.log(`Wrapped ${data.year}: ${data.total} contributions, ${data.longestStreak}-day streak, personality "${data.personality.name}". Wrote ${Object.keys(cards).join(", ")} to ${path.relative(process.cwd(), OUT) || OUT}${DEMO ? " (demo data)" : ""}.`);

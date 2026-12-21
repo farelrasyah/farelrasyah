@@ -21,99 +21,11 @@
 
 <br />
 
-<details>
-<summary><b>About me, the Go version</b></summary>
-<br>
-
-```go
-package main
-
-import "fmt"
-
-type Engineer struct {
-    Name         string
-    Role         string
-    Education    string
-    Interests    []string
-    CurrentFocus string
-}
-
-func main() {
-    me := Engineer{
-        Name:      "Farel Rasyah Friyono",
-        Role:      "Full Stack Software Engineer",
-        Education: "Informatics @ Institut Asia Malang",
-        Interests: []string{
-            "Backend Engineering",
-            "Mobile Development",
-            "Web Development",
-            "APIs & Automation",
-        },
-        CurrentFocus: "Building reliable web and mobile products",
-    }
-    fmt.Printf("Hello, World! I'm %s\n", me.Name)
-}
-```
-
-</details>
-
-<details>
-<summary><b>Tech stack</b></summary>
-<br>
-
-<details open>
-<summary><b>🧩 Languages</b></summary>
-<br>
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>🛠️ Frameworks & Libraries</b></summary>
-<br>
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>🗄️ Databases & Infrastructure</b></summary>
-<br>
-
-![Postgres](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>🧰 Tools & Others</b></summary>
-<br>
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-</details>
-
-</details>
+<div align="center">
+  <img src="wrapped/cards/about.svg" width="100%" alt="About Farel Rasyah" />
+  <br /><br />
+  <img src="wrapped/cards/stack.svg" width="100%" alt="Farel Rasyah technology stack" />
+</div>
 
 <br />
 

@@ -8,7 +8,7 @@ cards_dir = Path("wrapped/cards")
 content = readme.read_text(encoding="utf-8")
 updates = []
 
-for name in ("hero", "stats", "top", "career"):
+for name in ("hero", "stats", "top", "career", "about", "stack"):
     source = cards_dir / f"{name}.svg"
     version = sha256(source.read_bytes()).hexdigest()[:16]
     target = cards_dir / f"{name}-{version}.svg"
