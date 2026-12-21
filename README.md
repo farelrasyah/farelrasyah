@@ -1,124 +1,124 @@
-<div align="center">
-
-# Hi, I'm Farel Rasyah
-
-### Mobile & Web Developer | API Whisperer
-  <img src="https://user-images.githubusercontent.com/22107794/139580686-887df369-edb8-4bc8-b607-4fbf6d7e4866.gif">
-
-I create scalable web applications, mobile products, automation systems, and custom software solutions.
-
-<br>
+<!-- Cards in wrapped/cards are regenerated daily by .github/workflows/wrapped.yml. Edit wrapped/config.json to change the text. -->
 
 <div align="center">
-
-<a href="https://farelrasyah.me">
-  <img src="https://skillicons.dev/icons?i=cloudflare" height="50" />
-</a>
-&nbsp;&nbsp;
-<a href="mailto:farelrasyah87@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail" height="48" />
-</a>
-&nbsp;&nbsp;
-<a href="https://www.linkedin.com/farelrasyah">
-  <img src="https://skillicons.dev/icons?i=linkedin" height="48" />
-</a>
-&nbsp;&nbsp;
-<a href="https://www.instagram.com/farelrasyah">
-  <img src="https://skillicons.dev/icons?i=instagram" height="48" />
-</a>
-
+  <img src="wrapped/cards/hero.svg" width="100%" alt="Farel's GitHub Wrapped" />
 </div>
-
-<br>
-
-</div>
-
-<div align="center">
-
-I design and build modern digital experiences that combine thoughtful design with scalable engineering. From interactive websites and mobile applications to backend architectures, APIs, and intelligent automation, I create software that is fast, reliable, and built to solve real-world problems with precision and lasting impact.
-
-
-</div>
-
----
-
-## What I Do
-
-<div align="center">
-
-| Product Development | Engineering Solutions | Automation & Growth |
-|:---:|:---:|:---:|
-| Web Applications | API Development | Workflow Automation |
-| Mobile Applications | System Integration | Process Optimization |
-| SaaS Platforms | Custom Software | Internal Tools |
-| MVP Development | Cloud Infrastructure | Digital Transformation |
-
-</div>
-
----
-
-## What I Build
-
-<div align="center">
-
-<table>
-<tr>
-
-<td width="33%" align="center">
-
-### Web Platforms
-
-Modern web applications designed for performance, scalability, and long-term maintainability.
-
-</td>
-
-<td width="33%" align="center">
-
-### Mobile Products
-
-Cross-platform mobile experiences built for real users and real business needs.
-
-</td>
-
-<td width="33%" align="center">
-
-### Automation Systems
-
-Intelligent workflows and integrations that reduce repetitive work and increase operational efficiency.
-
-</td>
-
-</tr>
-</table>
-
-</div>
-
-## Technology
-
-<div align="center">
-
-### Core Technology Ecosystem
-
-<img src="https://skillicons.dev/icons?perline=10&i=html,css,sass,bootstrap,materialui,ts,js,react,nextjs,tailwind,redux,vite,flutter,dart,nodejs,express,nestjs,php,laravel,py,fastapi,golang,prisma,mysql,postgres,mongodb,sqlite,redis,firebase,supabase,docker,githubactions,vercel,cloudflare,graphql,git,github,figma,vscode,androidstudio,postman,linux,nginx,bun,npm,pnpm,electron,bash,powershell,md" />
-
-</div>
-
----
-
-## Engineering Activity
 
 <p align="center">
-  <a href="https://github.com/farelrasyah">
-    <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=farelrasyah&theme=github-compact&radius=16&hide_border=true"
-      alt="My Activity Graph"
-    />
-  </a>
+  <a href="https://www.farelrasyah.my.id/"><b>Portfolio</b></a> ·
+  <a href="https://www.linkedin.com/in/farelrasyah/"><b>LinkedIn</b></a> ·
+  <a href="https://www.instagram.com/farelrasyah/"><b>Instagram</b></a> ·
+  <a href="mailto:farelrasyah87@gmail.com"><b>Email</b></a>
 </p>
 
----
-![snake gif](https://raw.githubusercontent.com/farelrasyah/activity-snake/output/github-contribution-grid-snake.svg)
----
+<div align="center">
+  <img src="wrapped/cards/stats.svg" width="100%" alt="GitHub stats this year: contributions, streak, best month, best day, stars, top languages and coding personality" />
+  <br /><br />
+  <img src="wrapped/cards/top.svg" width="100%" alt="Top repos and numbers this year" />
+  <br /><br />
+  <img src="wrapped/cards/career.svg" width="100%" alt="Career so far: Ovara, Universal Big Data, and PaperPlay Studio" />
+</div>
 
+<br />
 
+<details>
+<summary><b>About me, the Go version</b></summary>
+<br>
 
+```go
+package main
+
+import "fmt"
+
+type Engineer struct {
+    Name         string
+    Role         string
+    Education    string
+    Interests    []string
+    CurrentFocus string
+}
+
+func main() {
+    me := Engineer{
+        Name:      "Farel Rasyah Friyono",
+        Role:      "Full Stack Software Engineer",
+        Education: "Informatics @ Institut Asia Malang",
+        Interests: []string{
+            "Backend Engineering",
+            "Mobile Development",
+            "Web Development",
+            "APIs & Automation",
+        },
+        CurrentFocus: "Building reliable web and mobile products",
+    }
+    fmt.Printf("Hello, World! I'm %s\n", me.Name)
+}
+```
+
+</details>
+
+<details>
+<summary><b>Tech stack</b></summary>
+<br>
+
+<details open>
+<summary><b>🧩 Languages</b></summary>
+<br>
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+</details>
+
+<details open>
+<summary><b>🛠️ Frameworks & Libraries</b></summary>
+<br>
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+</details>
+
+<details open>
+<summary><b>🗄️ Databases & Infrastructure</b></summary>
+<br>
+
+![Postgres](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+
+</details>
+
+<details open>
+<summary><b>🧰 Tools & Others</b></summary>
+<br>
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</details>
+
+</details>
+
+<br />
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=farelrasyah&style=flat-square&color=121212&label=profile+views" alt="Profile views" />
+  <br />
+  <sub>Wrapped cards refresh every day via GitHub Actions.</sub>
+</p>

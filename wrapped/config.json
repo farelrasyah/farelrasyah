@@ -1,0 +1,23 @@
+{
+  "login": "farelrasyah",
+  "displayName": "Farel",
+  "tagline": "Full Stack Developer · Web, Mobile & Backend",
+  "year": null,
+  "career": [
+    {
+      "name": "Ovara",
+      "role": "Founder",
+      "period": "2026 to now"
+    },
+    {
+      "name": "Universal Big Data",
+      "role": "Mobile Developer Intern",
+      "period": "2024 to 2025"
+    },
+    {
+      "name": "PaperPlay Studio",
+      "role": "Mobile & Backend Intern",
+      "period": "2024"
+    }
+  ]
+}
