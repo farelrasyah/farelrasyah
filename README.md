@@ -12,9 +12,9 @@
 </p>
 
 <div align="center">
-  <img src="wrapped/cards/stats-347eb9390d5bab8b.svg" width="100%" alt="GitHub stats this year: contributions, streak, best month, best day, stars, top languages and coding personality" />
+  <img src="wrapped/cards/stats-f5449b25116f708f.svg" width="100%" alt="GitHub stats this year: contributions, streak, best month, best day, stars, top languages and coding personality" />
   <br /><br />
-  <img src="wrapped/cards/top-4c4bf381ad0a577d.svg" width="100%" alt="Top repos and numbers this year" />
+  <img src="wrapped/cards/top-72714f334069ffac.svg" width="100%" alt="Top repos and numbers this year" />
   <br /><br />
   <img src="wrapped/cards/career-dafc04ebf3472c9a.svg" width="100%" alt="Career so far: Ovara, Universal Big Data, and PaperPlay Studio" />
 </div>
