@@ -12,7 +12,7 @@
 </p>
 
 <div align="center">
-  <img src="wrapped/cards/stats-f5449b25116f708f.svg" width="100%" alt="GitHub stats this year: contributions, streak, best month, best day, stars, top languages and coding personality" />
+  <img src="wrapped/cards/stats-7ecfff346a1f2206.svg" width="100%" alt="GitHub stats this year: contributions, streak, best month, best day, stars, top languages and coding personality" />
   <br /><br />
   <img src="wrapped/cards/top-72714f334069ffac.svg" width="100%" alt="Top repos and numbers this year" />
   <br /><br />
